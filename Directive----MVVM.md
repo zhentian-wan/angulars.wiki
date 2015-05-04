@@ -150,3 +150,7 @@ function link($scope, $element, $attrs, $ctrl) {
 * Author uses `this.file = files; this.uploadFiles = uploadFies;` to exports the function or variables.
 * `$scope` should only be used when `$on, $watch`.
 * `controllerAs: 'vm'` which I alias the Controller under `vm` (standing for ViewModel). Essentially instead of injecting `$scope`, the Controller binds itself to the `$scope` under our `vm` alias, essentially creating `$scope.vm`. I treat this as a Controller "**Class**" and we can dive into using the this keyword instead of **$scope**.
+
+
+# Recapping and MVVM (Model-View-ViewModel)
+This approach allows the Controller to be used as a ViewModel, and to use the link function to properly deal with DOM manipulation whilst making easy work of communicating back to our Controller. The approach also promotes better separation of concerns, as well as separation of the code itself, such as breaking the functions out and assigning them, rather than nesting under another layer of code (such as inside an Object).
