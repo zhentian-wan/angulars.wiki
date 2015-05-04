@@ -1,5 +1,15 @@
 **Source**: [Killing it with Angular Directives; Structure and MVVM](http://toddmotto.com/killing-it-with-angular-directives-structure-and-mvvm/)
 
+```
+Highlights:
+
+1. How to write a directive in good shape.
+2. When use 'link' and 'controller'.
+3. About controllerAs.
+4. In link function call the functions in controller by $ctrl.
+5. MVVM 
+```
+
 # Style
 
 **_Bad_**:
@@ -59,8 +69,8 @@ angular.module('uploadFile', uploadFile);
 
 Author of that article calls **controller (presentational layer)**, **link (DOM layer)** and **Service (business logic layer)**.
 
-**Controller**: When need to call API to fetch data (uploadFile).
-**Link**: DOM manipulation (Drag & drop).
+* **Controller**: When need to call API to fetch data (uploadFile).
+* **Link**: DOM manipulation (Drag & drop).
 
 Template:
 ```
@@ -150,6 +160,7 @@ function link($scope, $element, $attrs, $ctrl) {
 * Author uses `this.file = files; this.uploadFiles = uploadFies;` to exports the function or variables.
 * `$scope` should only be used when `$on, $watch`.
 * `controllerAs: 'vm'` which I alias the Controller under `vm` (standing for ViewModel). Essentially instead of injecting `$scope`, the Controller binds itself to the `$scope` under our `vm` alias, essentially creating `$scope.vm`. I treat this as a Controller "**Class**" and we can dive into using the this keyword instead of **$scope**.
+* inject`$ctrl` into link function, then use it to call the functions in controller.
 
 
 # Recapping and MVVM (Model-View-ViewModel)
