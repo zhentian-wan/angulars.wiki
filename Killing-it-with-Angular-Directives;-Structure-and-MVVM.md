@@ -33,7 +33,7 @@ function uploadFile(){
     }
 }
 
-angular.module('uploadFile', uploadFile);
+angular.directive('uploadFile', uploadFile);
 ```
 
 _**Recommend**_:
@@ -62,7 +62,7 @@ function uploadFile() {
     }
 }
 
-angular.module('uploadFile', uploadFile);
+angular.directive('uploadFile', uploadFile);
 ```
 
 # Use 'link' or 'Controller' ?
